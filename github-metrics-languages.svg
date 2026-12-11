@@ -11,7 +11,7 @@
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                         <path fill-rule="evenodd" d="M1.5 2.75a.25.25 0 01.25-.25h12.5a.25.25 0 01.25.25v8.5a.25.25 0 01-.25.25h-6.5a.75.75 0 00-.53.22L4.5 14.44v-2.19a.75.75 0 00-.75-.75h-2a.25.25 0 01-.25-.25v-8.5zM1.75 1A1.75 1.75 0 000 2.75v8.5C0 12.216.784 13 1.75 13H3v1.543a1.457 1.457 0 002.487 1.03L8.061 13h6.189A1.75 1.75 0 0016 11.25v-8.5A1.75 1.75 0 0014.25 1H1.75zm5.03 3.47a.75.75 0 010 1.06L5.31 7l1.47 1.47a.75.75 0 01-1.06 1.06l-2-2a.75.75 0 010-1.06l2-2a.75.75 0 011.06 0zm2.44 0a.75.75 0 000 1.06L10.69 7 9.22 8.47a.75.75 0 001.06 1.06l2-2a.75.75 0 000-1.06l-2-2a.75.75 0 00-1.06 0z"/>
                     </svg>
-                    12 Languages
+                    13 Languages
                 </h2>
             </section>
             <section class="column">
@@ -21,14 +21,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="209.00932958017134" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="209.00932958017134" y="0" width="145.3261138937824" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="354.3354434739537" y="0" width="58.97337825587534" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="413.3088217298291" y="0" width="36.29979491812528" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="449.60861664795436" y="0" width="4.32910932421527" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="453.93772597216963" y="0" width="2.879076899787041" height="8" fill="#c6538c"/>
-                    <rect mask="url(#languages-bar)" x="456.81680287195667" y="0" width="2.726494882840111" height="8" fill="#336790"/>
-                    <rect mask="url(#languages-bar)" x="459.54329775479675" y="0" width="0.456702245203235" height="8" fill="#fcb32c"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="209.63424277344973" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="209.63424277344973" y="0" width="143.15956508775005" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="352.79380786119975" y="0" width="59.03173067980287" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="411.82553854100263" y="0" width="37.46419446272834" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="449.289733003731" y="0" width="4.738370480125465" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="454.02810348385646" y="0" width="2.836155084480894" height="8" fill="#c6538c"/>
+                    <rect mask="url(#languages-bar)" x="456.8642585683373" y="0" width="2.6858477886957783" height="8" fill="#336790"/>
+                    <rect mask="url(#languages-bar)" x="459.5501063570331" y="0" width="0.4498936429668842" height="8" fill="#fcb32c"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -40,8 +40,8 @@
                                 TypeScript
                             </div>
                             <small>
-                                <div>5.61 MB</div>
-                                <div>45.44%</div>
+                                <div>5.71 MB</div>
+                                <div>45.57%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -52,8 +52,8 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>1.58 MB</div>
-                                <div>12.82%</div>
+                                <div>1.61 MB</div>
+                                <div>12.83%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -64,8 +64,8 @@
                                 Python
                             </div>
                             <small>
-                                <div>116 kB</div>
-                                <div>0.94%</div>
+                                <div>129 kB</div>
+                                <div>1.03%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -77,7 +77,7 @@
                             </div>
                             <small>
                                 <div>73.1 kB</div>
-                                <div>0.59%</div>
+                                <div>0.58%</div>
                             </small>
                         </div>
                     </section>
@@ -91,7 +91,7 @@
                             </div>
                             <small>
                                 <div>3.90 MB</div>
-                                <div>31.59%</div>
+                                <div>31.12%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -102,8 +102,8 @@
                                 CSS
                             </div>
                             <small>
-                                <div>973 kB</div>
-                                <div>7.89%</div>
+                                <div>1.02 MB</div>
+                                <div>8.14%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -115,7 +115,7 @@
                             </div>
                             <small>
                                 <div>77.2 kB</div>
-                                <div>0.63%</div>
+                                <div>0.62%</div>
                             </small>
                         </div>
                         <div class="field language details">
